@@ -50,6 +50,10 @@ To let `00_MDMMCGuard` recognize your mod as Android/MDMMC-ready without showing
 
 > Mods that directly reference `MobileUiKit.dll` are also automatically recognized as MDMMC-compatible.
 
+### 📝 Future Project
+- [ ] Google Play Version Support
+- [ ] Rootless solution with Revanced
+
 ---
 
 <a id="简体中文"></a>
@@ -87,7 +91,10 @@ To let `00_MDMMCGuard` recognize your mod as Android/MDMMC-ready without showing
 
 > 凡直接引用 `MobileUiKit.dll` 的 Mod 也会被 `00_MDMMCGuard` 自动识别为已适配 MDMMC。
 
----
+### 📝 未来画饼
+- [ ] Google Play国际版支持
+- [ ] 基于Revanced的免Root安装方案
+
 
 <div align="center">
 <sub>Disclaimer: MDMMC is an independent community project and is not affiliated with PeroPeroGames or hasuhasu. Please support the official game!</sub>
